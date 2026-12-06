@@ -21,9 +21,10 @@ signiert ist: „Weitere Informationen“ › „Trotzdem ausführen“.
 | Maus | zielen |
 | Linksklick | schießen |
 | Mausrad oder 1 / 2 | Waffe wechseln (Schrotflinte, Nagelpistole) |
-| R | nachladen |
 | F | Taschenlampe |
 | Esc | Pause |
+
+Nachgeladen wird von selbst: sofort, wenn die Waffe leer ist, sonst nach kurzer Feuerpause.
 
 Eine Runde dauert drei Minuten. Im Licht ist man halbwegs sicher, im Düsteren wohnen die Zombietauben. Im Dreck
 sinkt die Energie. Der Hochdruckreiniger macht alles sauber, bringt aber keine Punkte.
