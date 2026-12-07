@@ -6,9 +6,8 @@ Ich-Shooter in einer Tiefgarage in Essen. Irgendwas stimmt mit den Tauben nicht.
 
 ## Starten
 
-`PigeonMassacreEssen.exe` herunterladen und doppelklicken. Mehr braucht es nicht (Windows 64 Bit, Grafikkarte mit
-Vulkan). Die Datei ist rund 190 MB groß und liegt in Git LFS: auf GitHub die Datei öffnen und „Download“
-wählen, oder das Repo mit installiertem Git LFS klonen.
+Unter **Releases** (rechts auf der Repo-Seite) die neueste Version öffnen, dort `PigeonMassacreEssen.exe`
+herunterladen und doppelklicken. Mehr braucht es nicht (Windows 64 Bit, Grafikkarte mit Vulkan, rund 200 MB).
 
 Windows zeigt beim ersten Start eventuell „Der Computer wurde durch Windows geschützt“, weil die Datei nicht
 signiert ist: „Weitere Informationen“ › „Trotzdem ausführen“.
@@ -25,6 +24,8 @@ signiert ist: „Weitere Informationen“ › „Trotzdem ausführen“.
 | Esc | Pause |
 
 Nachgeladen wird von selbst: sofort, wenn die Waffe leer ist, sonst nach kurzer Feuerpause.
+
+Ruckelt das Spiel, im Start- oder Pausenmenü **GRAFIK** auf MITTEL oder NIEDRIG stellen (wird gespeichert).
 
 Eine Runde dauert drei Minuten. Im Licht ist man halbwegs sicher, im Düsteren wohnen die Zombietauben. Im Dreck
 sinkt die Energie. Der Hochdruckreiniger macht alles sauber, bringt aber keine Punkte.
